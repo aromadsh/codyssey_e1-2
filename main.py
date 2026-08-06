@@ -1,9 +1,9 @@
 from quiz_game import QuizGame
 
 
-def main():
+def main() -> None:
     game = QuizGame()
-    game.play_quiz()
+    game.run()
 
 
 if __name__ == "__main__":
