@@ -314,43 +314,43 @@ git pull origin main
 
 ### 메뉴 화면
 
-![메뉴 화면](docs/screenshots/01-menu.png)
+![메뉴 화면](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/01_menu.png)
 
 ### 입력 오류 처리
 
-![입력 오류 처리](docs/screenshots/02-input-error.png)
+![입력 오류 처리](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/02_input_error.png)
 
 ### 퀴즈 실행 및 정답 판정
 
-![퀴즈 실행 결과](docs/screenshots/03-play-result.png)
+![퀴즈 실행 결과](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/03_play_result.png)
 
 ### 퀴즈 추가
 
-![퀴즈 추가](docs/screenshots/04-add-quiz.png)
+![퀴즈 추가](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/04_add_quiz.png)
 
 ### 재실행 후 데이터 유지
 
-![데이터 유지](docs/screenshots/05-persistence.png)
+![데이터 유지](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/05_persistence.png)
 
 ### Ctrl+C / EOF 안전 종료
 
-![안전 종료](docs/screenshots/06-safe-exit.png)
+![안전 종료](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/06_safe_exit.png)
 
 ### 손상된 JSON 데이터 복구
 
-![JSON 복구](docs/screenshots/07-json-recovery.png)
+![JSON 복구](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/07_json_recovery.png)
 
 ### Git 브랜치 및 병합 기록
 
-![Git 로그](docs/screenshots/08-git-log.png)
+![Git 로그](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/08_git_log.png)
 
 ### Git Clone 실습
 
-![Git Clone](docs/screenshots/09-clone.png)
+![Git Clone](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/09_clone.png)
 
 ### Git Pull 실습
 
-![Git Pull](docs/screenshots/10-pull.png)
+![Git Pull](https://github.com/aromadsh/codyssey_e1-2/blob/main/docs/screenshots/10_pull.png)
 
 ## 13. 실행 방법 요약
 
